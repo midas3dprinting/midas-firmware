@@ -8,4 +8,4 @@ automatically; you don't need to do anything here.
 | Platform Departures Board | departures/latest.json |
 
 Licence: see LICENSE. Open-source components: see THIRD-PARTY-NOTICES.md.
-Security issues: [security@yourdomain]
+Security issues: [midas3dprinting@gmail.com]
